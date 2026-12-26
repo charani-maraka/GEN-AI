@@ -1,0 +1,72 @@
+CHUNKING:
+-It converts or split the document into small parts(chunks).
+-each chunks will be having 10 characters
+
+
+WHY CHUNKING IS REQUIRED AND CAN WE TAKE THE ENTIRE CONTEXT?
+-no,if we take entire context(document),during Retrieval we wont be getting relevant chunks.
+-Chunking helps to retrive the Correct chunks.
+
+
+CHUNKING TECHNIQUE:
+1)Fixed size Chunking
+2)Chunk overlap Chunking (or) Sliding window Chunking     # we use in RAG
+3)Sentence based Chunking
+4)Paragraph based Chunking
+5)Recursive Chunking                                      # we use in RAG
+6)Semantic Chunking                                       # based on clustering(grouping similar patterns)
+7)document structured Chunking
+8)Agent-LLM based Chunking
+
+
+1)Fixed size Chunking:
+  -it converts the document into chunks with the help of "chunk_size"
+  -chunk size is fixed here.
+
+  DRAWBACK:
+   -Breaks the word
+   -no relation between chunks
+
+  context=Stemming is a NLp Technique that reduces the words to its root form by removing the prefixes or suffixes.
+  -chunk_size=20
+
+   chunk 1=>Stemming is a NLp Technique
+   chunk 2=>Chnique that reduces
+   chunk 3=>The words to its roo
+   chunk 4=>t form by removing p
+   chunk 5=>refixes or suffixes
+
+
+
+2)Sliding window(chunk overlap) Chunking:
+  -It converts or splits the document into small parts(chunks)
+  
+  Why it is required and can we take the entire context?
+  -No,if we take entire context(document),during retreival we wont be getting relevant chunks.
+
+  if chunk_size=100,overlap should be 20-50
+  context=Stemming is a NLp Technique that reduces the words to its root form by removing the prefixes or suffixes.
+
+  chunk_size=50
+
+  chunk 1=>It converts
+
+
+
+
+
+
+
+agent)
+ give prompt(doc)
+ llm should retrieve chunks
+
+
+
+research
+ *code generation ollama model
+
+
+
+
+download more parameter qwen ollama model>3m
